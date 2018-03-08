@@ -8,11 +8,11 @@
         });
 
 
-//set the on activity result in Activity class or fragment class  
+# //set the on activity result in Activity class or fragment class  
  public void onActivityResult(int requestCode, int resultCode, Intent data) {
        fileUploader.setActivityResult(requestCode,resultCode,data);
  }
-//set the permission request result here
+# //set the permission request result here
   @Override
     public void onRequestPermissionsResult(int requestCode, @NonNull String[] permissions, @NonNull int[] grantResults) {
         Log.e("dooth-permission","onRequestPermissionsResult 1");
